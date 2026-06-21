@@ -1,0 +1,721 @@
+sku,product_name,category,subcategory,brand,supplier_id,unit_cost,list_price,tax_rate,active
+SKU00001,SafariLine Oral Care Item 1,Personal Care,Oral Care,MetroChoice,SUP026,353.58,469.02,0.16,True
+SKU00002,BluePeak Fresh Produce Item 2,Grocery,Fresh Produce,MetroChoice,SUP040,185.69,216.77,0.16,True
+SKU00003,Amani Fresh Produce Item 3,Grocery,Fresh Produce,Amani,SUP031,225.72,286.99,0.16,True
+SKU00004,MetroChoice Small Appliances Item 4,Home & Living,Small Appliances,Harvest,SUP057,666.12,896.22,0.16,True
+SKU00005,BluePeak Phones Item 5,Electronics,Phones,BluePeak,SUP009,9179.01,10833.12,0.16,True
+SKU00006,BluePeak Dairy Item 6,Grocery,Dairy,Amani,SUP034,76.51,116.0,0.16,True
+SKU00007,Harvest Kitchenware Item 7,Home & Living,Kitchenware,BluePeak,SUP036,410.27,506.18,0.16,True
+SKU00008,Rafiki Phones Item 8,Electronics,Phones,Nova,SUP004,4258.6,4924.42,0.16,True
+SKU00009,BluePeak Beverages Item 9,Grocery,Beverages,Rafiki,SUP042,52.92,79.6,0.16,True
+SKU00010,Rafiki Fresh Produce Item 10,Grocery,Fresh Produce,BluePeak,SUP005,239.38,320.75,0.16,True
+SKU00011,MetroChoice Kitchenware Item 11,Home & Living,Kitchenware,SunVale,SUP002,639.46,894.19,0.16,True
+SKU00012,Nova Bedding Item 12,Home & Living,Bedding,Kifaru,SUP041,1067.21,1661.66,0.16,True
+SKU00013,SafariLine Kidswear Item 13,Fashion,Kidswear,BluePeak,SUP018,745.25,1193.74,0.16,True
+SKU00014,AfriPure Beverages Item 14,Grocery,Beverages,SunVale,SUP005,268.06,362.66,0.16,False
+SKU00015,SunVale Snacks Item 15,Grocery,Snacks,SunVale,SUP043,171.39,230.04,0.16,True
+SKU00016,SunVale Phones Item 16,Electronics,Phones,SunVale,SUP050,3040.32,3660.42,0.16,True
+SKU00017,Rafiki Audio Item 17,Electronics,Audio,Kifaru,SUP018,4022.71,4861.04,0.16,True
+SKU00018,AfriPure Bedding Item 18,Home & Living,Bedding,BluePeak,SUP011,1864.32,2119.71,0.16,True
+SKU00019,SunVale Computing Item 19,Electronics,Computing,SafariLine,SUP059,1981.03,2169.33,0.16,False
+SKU00020,Harvest Snacks Item 20,Grocery,Snacks,Rafiki,SUP056,377.46,414.46,0.16,True
+SKU00021,SunVale Staples Item 21,Grocery,Staples,SunVale,SUP045,72.61,98.64,0.16,True
+SKU00022,MetroChoice Bedding Item 22,Home & Living,Bedding,Amani,SUP011,150.29,228.61,0.16,True
+SKU00023,AfriPure Womenswear Item 23,Fashion,Womenswear,SafariLine,SUP033,111.57,166.7,0.16,True
+SKU00024,Harvest Kidswear Item 24,Fashion,Kidswear,AfriPure,SUP014,142.17,193.11,0.16,True
+SKU00025,SafariLine Beverages Item 25,Grocery,Beverages,Harvest,SUP023,70.29,77.64,0.16,True
+SKU00026,MetroChoice Menswear Item 26,Fashion,Menswear,AfriPure,SUP024,570.65,758.49,0.16,True
+SKU00027,Rafiki Dairy Item 27,Grocery,Dairy,Amani,SUP022,186.0,249.03,0.16,True
+SKU00028,SafariLine Hair Care Item 28,Personal Care,Hair Care,Harvest,SUP003,185.13,206.44,0.16,False
+SKU00029,Amani Phones Item 29,Electronics,Phones,AfriPure,SUP037,9799.06,11360.1,0.16,True
+SKU00030,Kifaru Footwear Item 30,Fashion,Footwear,MetroChoice,SUP034,634.11,933.78,0.16,True
+SKU00031,Amani Fresh Produce Item 31,Grocery,Fresh Produce,Kifaru,SUP011,156.64,187.58,0.16,True
+SKU00032,SafariLine Kitchenware Item 32,Home & Living,Kitchenware,MetroChoice,SUP035,1066.43,1173.74,0.16,True
+SKU00033,Nova Hair Care Item 33,Personal Care,Hair Care,SunVale,SUP038,142.05,196.58,0.16,True
+SKU00034,Nova Cleaning Item 34,Home & Living,Cleaning,BluePeak,SUP007,987.5,1076.54,0.16,True
+SKU00035,AfriPure Cleaning Item 35,Home & Living,Cleaning,MetroChoice,SUP012,369.22,411.9,0.16,True
+SKU00036,AfriPure Phones Item 36,Electronics,Phones,Kifaru,SUP022,7044.58,7848.22,0.16,True
+SKU00037,AfriPure Womenswear Item 37,Fashion,Womenswear,SunVale,SUP036,173.54,255.25,0.16,True
+SKU00038,Harvest Snacks Item 38,Grocery,Snacks,Rafiki,SUP049,156.08,214.64,0.16,True
+SKU00039,AfriPure Womenswear Item 39,Fashion,Womenswear,Nova,SUP001,852.77,1167.71,0.16,True
+SKU00040,AfriPure Beverages Item 40,Grocery,Beverages,Kifaru,SUP032,78.18,106.65,0.16,True
+SKU00041,SafariLine Footwear Item 41,Fashion,Footwear,SunVale,SUP032,1878.41,2252.02,0.16,True
+SKU00042,AfriPure Small Appliances Item 42,Home & Living,Small Appliances,Nova,SUP033,853.4,986.14,0.16,True
+SKU00043,SunVale Womenswear Item 43,Fashion,Womenswear,AfriPure,SUP004,494.31,551.88,0.16,True
+SKU00044,Nova Menswear Item 44,Fashion,Menswear,BluePeak,SUP012,1086.65,1746.78,0.16,True
+SKU00045,Harvest Dairy Item 45,Grocery,Dairy,Amani,SUP006,161.97,216.21,0.16,True
+SKU00046,Amani Beverages Item 46,Grocery,Beverages,SafariLine,SUP010,231.94,314.8,0.16,True
+SKU00047,Kifaru Beverages Item 47,Grocery,Beverages,Kifaru,SUP054,60.76,88.78,0.16,True
+SKU00048,SunVale Audio Item 48,Electronics,Audio,Amani,SUP020,4642.44,5498.74,0.16,True
+SKU00049,Rafiki Staples Item 49,Grocery,Staples,Kifaru,SUP052,91.48,114.27,0.16,True
+SKU00050,SafariLine Cleaning Item 50,Home & Living,Cleaning,SunVale,SUP041,283.52,309.35,0.16,True
+SKU00051,Harvest Oral Care Item 51,Personal Care,Oral Care,BluePeak,SUP014,233.85,361.33,0.16,True
+SKU00052,Harvest Baby Care Item 52,Personal Care,Baby Care,MetroChoice,SUP014,189.75,262.52,0.16,True
+SKU00053,BluePeak Audio Item 53,Electronics,Audio,Kifaru,SUP038,2125.8,2439.3,0.16,True
+SKU00054,Kifaru Oral Care Item 54,Personal Care,Oral Care,Harvest,SUP028,355.65,551.04,0.16,True
+SKU00055,Kifaru Beverages Item 55,Grocery,Beverages,Nova,SUP021,212.4,302.77,0.16,True
+SKU00056,Nova Cleaning Item 56,Home & Living,Cleaning,Rafiki,SUP028,931.83,1375.81,0.16,False
+SKU00057,Rafiki Fresh Produce Item 57,Grocery,Fresh Produce,Nova,SUP020,121.02,137.13,0.16,True
+SKU00058,SunVale Hair Care Item 58,Personal Care,Hair Care,BluePeak,SUP043,163.43,199.83,0.16,True
+SKU00059,Harvest Womenswear Item 59,Fashion,Womenswear,Harvest,SUP037,290.23,341.76,0.16,True
+SKU00060,SafariLine Kidswear Item 60,Fashion,Kidswear,Rafiki,SUP043,428.53,490.2,0.16,True
+SKU00061,AfriPure Beverages Item 61,Grocery,Beverages,Rafiki,SUP042,58.4,89.9,0.16,True
+SKU00062,SafariLine Baby Care Item 62,Personal Care,Baby Care,AfriPure,SUP003,1106.16,1405.51,0.16,True
+SKU00063,BluePeak Staples Item 63,Grocery,Staples,Harvest,SUP013,165.33,200.57,0.16,True
+SKU00064,Harvest Kidswear Item 64,Fashion,Kidswear,AfriPure,SUP059,1734.4,1947.24,0.16,True
+SKU00065,Nova Fresh Produce Item 65,Grocery,Fresh Produce,Rafiki,SUP048,311.46,345.45,0.16,True
+SKU00066,SafariLine Snacks Item 66,Grocery,Snacks,Kifaru,SUP013,111.99,163.92,0.16,True
+SKU00067,BluePeak Oral Care Item 67,Personal Care,Oral Care,AfriPure,SUP045,365.29,437.59,0.16,True
+SKU00068,MetroChoice Phones Item 68,Electronics,Phones,SafariLine,SUP011,1654.79,1968.62,0.16,True
+SKU00069,Rafiki Computing Item 69,Electronics,Computing,Rafiki,SUP023,4414.09,4881.88,0.16,True
+SKU00070,Rafiki Womenswear Item 70,Fashion,Womenswear,AfriPure,SUP034,570.4,626.38,0.16,True
+SKU00071,SafariLine Beverages Item 71,Grocery,Beverages,AfriPure,SUP060,37.96,56.99,0.16,True
+SKU00072,BluePeak Accessories Item 72,Electronics,Accessories,Nova,SUP047,3770.39,4536.65,0.16,True
+SKU00073,Nova Fresh Produce Item 73,Grocery,Fresh Produce,BluePeak,SUP056,602.73,820.32,0.16,True
+SKU00074,Kifaru Accessories Item 74,Electronics,Accessories,BluePeak,SUP009,4018.39,4232.87,0.16,True
+SKU00075,Harvest Staples Item 75,Grocery,Staples,SafariLine,SUP011,131.76,143.72,0.16,True
+SKU00076,SafariLine Computing Item 76,Electronics,Computing,SunVale,SUP055,4837.02,5703.19,0.16,True
+SKU00077,MetroChoice Bedding Item 77,Home & Living,Bedding,AfriPure,SUP038,2305.02,3217.21,0.16,True
+SKU00078,SafariLine Hair Care Item 78,Personal Care,Hair Care,SafariLine,SUP022,132.53,167.94,0.16,True
+SKU00079,SafariLine Staples Item 79,Grocery,Staples,SunVale,SUP031,178.84,206.38,0.16,True
+SKU00080,AfriPure Audio Item 80,Electronics,Audio,Amani,SUP008,5017.95,5690.45,0.16,True
+SKU00081,MetroChoice Footwear Item 81,Fashion,Footwear,SafariLine,SUP020,487.5,604.06,0.16,True
+SKU00082,Amani Computing Item 82,Electronics,Computing,Kifaru,SUP043,2558.17,2954.16,0.16,True
+SKU00083,SafariLine Small Appliances Item 83,Home & Living,Small Appliances,Kifaru,SUP048,1528.61,1953.39,0.16,True
+SKU00084,MetroChoice Dairy Item 84,Grocery,Dairy,SunVale,SUP020,214.21,245.21,0.16,True
+SKU00085,AfriPure Dairy Item 85,Grocery,Dairy,Rafiki,SUP056,153.31,197.96,0.16,True
+SKU00086,SafariLine Accessories Item 86,Electronics,Accessories,Kifaru,SUP012,4708.34,5696.38,0.16,False
+SKU00087,SunVale Accessories Item 87,Electronics,Accessories,Harvest,SUP038,1419.22,1573.03,0.16,True
+SKU00088,MetroChoice Snacks Item 88,Grocery,Snacks,MetroChoice,SUP056,204.92,314.88,0.16,True
+SKU00089,SafariLine Skin Care Item 89,Personal Care,Skin Care,Amani,SUP057,100.99,119.37,0.16,True
+SKU00090,AfriPure Computing Item 90,Electronics,Computing,AfriPure,SUP032,2239.65,2667.96,0.16,True
+SKU00091,Nova Dairy Item 91,Grocery,Dairy,SunVale,SUP039,335.25,371.79,0.16,True
+SKU00092,BluePeak Baby Care Item 92,Personal Care,Baby Care,BluePeak,SUP045,172.89,191.88,0.16,False
+SKU00093,AfriPure Menswear Item 93,Fashion,Menswear,MetroChoice,SUP054,275.85,314.71,0.16,False
+SKU00094,Amani Kitchenware Item 94,Home & Living,Kitchenware,Kifaru,SUP025,479.2,523.18,0.16,True
+SKU00095,Rafiki Baby Care Item 95,Personal Care,Baby Care,SafariLine,SUP026,45.07,62.68,0.16,True
+SKU00096,SunVale Small Appliances Item 96,Home & Living,Small Appliances,BluePeak,SUP048,1185.73,1420.77,0.16,True
+SKU00097,Rafiki Phones Item 97,Electronics,Phones,Harvest,SUP041,2277.99,2467.38,0.16,True
+SKU00098,Amani Staples Item 98,Grocery,Staples,Rafiki,SUP013,129.6,157.89,0.16,True
+SKU00099,MetroChoice Phones Item 99,Electronics,Phones,Harvest,SUP005,2539.46,2788.29,0.16,True
+SKU00100,Nova Small Appliances Item 100,Home & Living,Small Appliances,Amani,SUP022,1694.47,2260.34,0.16,True
+SKU00101,Rafiki Hair Care Item 101,Personal Care,Hair Care,BluePeak,SUP054,428.53,519.29,0.16,False
+SKU00102,AfriPure Bedding Item 102,Home & Living,Bedding,MetroChoice,SUP032,535.42,589.02,0.16,True
+SKU00103,AfriPure Snacks Item 103,Grocery,Snacks,AfriPure,SUP054,126.27,203.18,0.16,True
+SKU00104,AfriPure Staples Item 104,Grocery,Staples,Harvest,SUP008,188.58,236.9,0.16,True
+SKU00105,AfriPure Bedding Item 105,Home & Living,Bedding,BluePeak,SUP043,998.96,1166.49,0.16,True
+SKU00106,BluePeak Beverages Item 106,Grocery,Beverages,MetroChoice,SUP052,67.26,93.81,0.16,True
+SKU00107,SafariLine Beverages Item 107,Grocery,Beverages,SafariLine,SUP037,393.62,547.96,0.16,True
+SKU00108,Rafiki Beverages Item 108,Grocery,Beverages,AfriPure,SUP024,119.8,173.18,0.16,True
+SKU00109,SafariLine Fresh Produce Item 109,Grocery,Fresh Produce,SafariLine,SUP023,41.45,49.38,0.16,True
+SKU00110,Kifaru Cleaning Item 110,Home & Living,Cleaning,Harvest,SUP058,1089.78,1609.98,0.16,True
+SKU00111,Harvest Skin Care Item 111,Personal Care,Skin Care,Nova,SUP011,192.11,225.84,0.16,True
+SKU00112,Kifaru Footwear Item 112,Fashion,Footwear,Kifaru,SUP016,946.97,1102.69,0.16,True
+SKU00113,Harvest Dairy Item 113,Grocery,Dairy,SafariLine,SUP007,133.2,151.67,0.16,True
+SKU00114,Amani Accessories Item 114,Electronics,Accessories,Nova,SUP027,1640.18,1872.11,0.16,True
+SKU00115,AfriPure Fresh Produce Item 115,Grocery,Fresh Produce,Amani,SUP033,472.35,560.49,0.16,True
+SKU00116,MetroChoice Audio Item 116,Electronics,Audio,Harvest,SUP002,4835.34,5248.17,0.16,True
+SKU00117,SunVale Bedding Item 117,Home & Living,Bedding,Nova,SUP008,332.29,378.87,0.16,True
+SKU00118,Kifaru Fresh Produce Item 118,Grocery,Fresh Produce,Kifaru,SUP046,119.7,146.71,0.16,True
+SKU00119,SunVale Dairy Item 119,Grocery,Dairy,Harvest,SUP042,155.37,233.59,0.16,True
+SKU00120,Rafiki Bedding Item 120,Home & Living,Bedding,Amani,SUP024,702.62,971.54,0.16,True
+SKU00121,SafariLine Baby Care Item 121,Personal Care,Baby Care,Rafiki,SUP019,417.34,594.39,0.16,True
+SKU00122,Rafiki Womenswear Item 122,Fashion,Womenswear,Rafiki,SUP053,89.31,133.12,0.16,True
+SKU00123,BluePeak Hair Care Item 123,Personal Care,Hair Care,SunVale,SUP018,195.07,244.05,0.16,True
+SKU00124,SunVale Small Appliances Item 124,Home & Living,Small Appliances,BluePeak,SUP025,415.87,470.57,0.16,True
+SKU00125,SunVale Staples Item 125,Grocery,Staples,AfriPure,SUP022,263.78,400.55,0.16,True
+SKU00126,Rafiki Snacks Item 126,Grocery,Snacks,AfriPure,SUP048,37.28,58.46,0.16,True
+SKU00127,SunVale Small Appliances Item 127,Home & Living,Small Appliances,Harvest,SUP045,754.79,906.88,0.16,True
+SKU00128,Rafiki Hair Care Item 128,Personal Care,Hair Care,Nova,SUP024,233.32,309.59,0.16,True
+SKU00129,Rafiki Bedding Item 129,Home & Living,Bedding,Kifaru,SUP042,1445.03,2258.03,0.16,True
+SKU00130,BluePeak Hair Care Item 130,Personal Care,Hair Care,Amani,SUP002,244.26,310.89,0.16,True
+SKU00131,Rafiki Small Appliances Item 131,Home & Living,Small Appliances,MetroChoice,SUP054,285.79,369.55,0.16,True
+SKU00132,AfriPure Snacks Item 132,Grocery,Snacks,MetroChoice,SUP045,67.82,85.39,0.16,True
+SKU00133,SafariLine Skin Care Item 133,Personal Care,Skin Care,Rafiki,SUP024,520.38,640.4,0.16,True
+SKU00134,SafariLine Kidswear Item 134,Fashion,Kidswear,SafariLine,SUP060,335.97,397.3,0.16,False
+SKU00135,Rafiki Fresh Produce Item 135,Grocery,Fresh Produce,Amani,SUP003,107.11,154.7,0.16,True
+SKU00136,SunVale Computing Item 136,Electronics,Computing,SunVale,SUP057,7054.25,8103.61,0.16,True
+SKU00137,MetroChoice Bedding Item 137,Home & Living,Bedding,Harvest,SUP012,282.82,400.85,0.16,True
+SKU00138,Amani Computing Item 138,Electronics,Computing,Nova,SUP055,4803.43,5261.42,0.16,True
+SKU00139,Harvest Fresh Produce Item 139,Grocery,Fresh Produce,MetroChoice,SUP021,80.18,125.76,0.16,True
+SKU00140,Kifaru Staples Item 140,Grocery,Staples,AfriPure,SUP041,430.33,544.59,0.16,True
+SKU00141,AfriPure Snacks Item 141,Grocery,Snacks,Kifaru,SUP018,247.96,372.85,0.16,True
+SKU00142,Rafiki Audio Item 142,Electronics,Audio,Amani,SUP021,1739.7,1869.35,0.16,True
+SKU00143,Amani Staples Item 143,Grocery,Staples,Rafiki,SUP057,70.65,100.46,0.16,False
+SKU00144,Amani Hair Care Item 144,Personal Care,Hair Care,BluePeak,SUP018,159.87,199.37,0.16,True
+SKU00145,Amani Beverages Item 145,Grocery,Beverages,Rafiki,SUP043,108.34,152.27,0.16,True
+SKU00146,SunVale Fresh Produce Item 146,Grocery,Fresh Produce,BluePeak,SUP028,39.02,62.93,0.16,True
+SKU00147,SafariLine Staples Item 147,Grocery,Staples,Amani,SUP058,68.53,85.94,0.16,True
+SKU00148,Nova Bedding Item 148,Home & Living,Bedding,Rafiki,SUP014,508.96,805.34,0.16,True
+SKU00149,Nova Womenswear Item 149,Fashion,Womenswear,Rafiki,SUP016,1034.96,1418.54,0.16,True
+SKU00150,Kifaru Womenswear Item 150,Fashion,Womenswear,SunVale,SUP045,885.75,1003.83,0.16,True
+SKU00151,BluePeak Footwear Item 151,Fashion,Footwear,Harvest,SUP039,191.93,298.47,0.16,True
+SKU00152,Rafiki Skin Care Item 152,Personal Care,Skin Care,AfriPure,SUP016,166.55,202.8,0.16,True
+SKU00153,Rafiki Beverages Item 153,Grocery,Beverages,Amani,SUP052,335.45,375.74,0.16,True
+SKU00154,Harvest Dairy Item 154,Grocery,Dairy,BluePeak,SUP003,466.89,661.38,0.16,True
+SKU00155,AfriPure Dairy Item 155,Grocery,Dairy,BluePeak,SUP037,203.75,230.6,0.16,True
+SKU00156,SunVale Beverages Item 156,Grocery,Beverages,Amani,SUP026,135.39,168.8,0.16,True
+SKU00157,Rafiki Baby Care Item 157,Personal Care,Baby Care,Amani,SUP012,121.24,163.9,0.16,True
+SKU00158,Kifaru Skin Care Item 158,Personal Care,Skin Care,Nova,SUP031,208.55,263.43,0.16,True
+SKU00159,Harvest Beverages Item 159,Grocery,Beverages,SafariLine,SUP032,141.06,212.44,0.16,True
+SKU00160,Amani Oral Care Item 160,Personal Care,Oral Care,SunVale,SUP020,289.6,447.54,0.16,True
+SKU00161,AfriPure Hair Care Item 161,Personal Care,Hair Care,Rafiki,SUP024,286.91,363.68,0.16,True
+SKU00162,Rafiki Snacks Item 162,Grocery,Snacks,Nova,SUP028,118.87,143.72,0.16,True
+SKU00163,Harvest Snacks Item 163,Grocery,Snacks,SafariLine,SUP049,84.1,118.42,0.16,True
+SKU00164,AfriPure Snacks Item 164,Grocery,Snacks,Nova,SUP027,67.88,106.06,0.16,True
+SKU00165,SunVale Bedding Item 165,Home & Living,Bedding,Harvest,SUP035,421.35,553.92,0.16,True
+SKU00166,Amani Oral Care Item 166,Personal Care,Oral Care,AfriPure,SUP024,223.23,263.73,0.16,False
+SKU00167,BluePeak Dairy Item 167,Grocery,Dairy,SunVale,SUP022,201.82,269.13,0.16,True
+SKU00168,MetroChoice Staples Item 168,Grocery,Staples,SunVale,SUP022,161.0,183.69,0.16,True
+SKU00169,SunVale Snacks Item 169,Grocery,Snacks,MetroChoice,SUP046,177.91,233.07,0.16,True
+SKU00170,SunVale Dairy Item 170,Grocery,Dairy,Rafiki,SUP026,63.83,94.72,0.16,True
+SKU00171,Amani Staples Item 171,Grocery,Staples,MetroChoice,SUP032,138.07,183.99,0.16,True
+SKU00172,AfriPure Staples Item 172,Grocery,Staples,Nova,SUP053,197.95,276.79,0.16,True
+SKU00173,BluePeak Womenswear Item 173,Fashion,Womenswear,SunVale,SUP026,779.96,932.63,0.16,True
+SKU00174,Rafiki Beverages Item 174,Grocery,Beverages,Nova,SUP058,125.46,153.15,0.16,True
+SKU00175,AfriPure Snacks Item 175,Grocery,Snacks,AfriPure,SUP040,73.76,110.77,0.16,True
+SKU00176,Rafiki Audio Item 176,Electronics,Audio,Kifaru,SUP006,13136.02,13833.96,0.16,True
+SKU00177,BluePeak Computing Item 177,Electronics,Computing,Nova,SUP036,1470.72,1741.47,0.16,True
+SKU00178,Kifaru Kitchenware Item 178,Home & Living,Kitchenware,AfriPure,SUP050,95.82,122.77,0.16,True
+SKU00179,BluePeak Hair Care Item 179,Personal Care,Hair Care,SafariLine,SUP023,351.64,538.09,0.16,True
+SKU00180,BluePeak Staples Item 180,Grocery,Staples,SunVale,SUP019,28.0,38.27,0.16,True
+SKU00181,SunVale Audio Item 181,Electronics,Audio,SafariLine,SUP010,3473.27,4101.16,0.16,True
+SKU00182,Rafiki Snacks Item 182,Grocery,Snacks,Nova,SUP009,379.39,531.51,0.16,True
+SKU00183,SunVale Audio Item 183,Electronics,Audio,SunVale,SUP025,2881.1,3411.76,0.16,False
+SKU00184,SafariLine Staples Item 184,Grocery,Staples,AfriPure,SUP059,231.19,276.84,0.16,True
+SKU00185,Rafiki Beverages Item 185,Grocery,Beverages,Rafiki,SUP006,155.27,216.71,0.16,True
+SKU00186,MetroChoice Womenswear Item 186,Fashion,Womenswear,Harvest,SUP058,593.32,653.45,0.16,True
+SKU00187,Harvest Fresh Produce Item 187,Grocery,Fresh Produce,Nova,SUP032,142.0,215.22,0.16,True
+SKU00188,Nova Small Appliances Item 188,Home & Living,Small Appliances,SafariLine,SUP002,1128.86,1370.37,0.16,True
+SKU00189,SunVale Phones Item 189,Electronics,Phones,BluePeak,SUP004,7845.97,8957.99,0.16,True
+SKU00190,Kifaru Snacks Item 190,Grocery,Snacks,AfriPure,SUP020,87.79,123.73,0.16,True
+SKU00191,Amani Beverages Item 191,Grocery,Beverages,SunVale,SUP035,49.77,78.71,0.16,True
+SKU00192,Kifaru Kitchenware Item 192,Home & Living,Kitchenware,BluePeak,SUP003,1030.97,1372.9,0.16,False
+SKU00193,Amani Kitchenware Item 193,Home & Living,Kitchenware,MetroChoice,SUP020,458.07,526.19,0.16,True
+SKU00194,SafariLine Phones Item 194,Electronics,Phones,Harvest,SUP018,5299.09,6056.32,0.16,True
+SKU00195,BluePeak Fresh Produce Item 195,Grocery,Fresh Produce,MetroChoice,SUP050,72.95,106.42,0.16,True
+SKU00196,Kifaru Fresh Produce Item 196,Grocery,Fresh Produce,AfriPure,SUP029,96.34,138.86,0.16,True
+SKU00197,Nova Kidswear Item 197,Fashion,Kidswear,SafariLine,SUP051,375.53,570.62,0.16,True
+SKU00198,SafariLine Beverages Item 198,Grocery,Beverages,MetroChoice,SUP009,154.11,202.7,0.16,True
+SKU00199,MetroChoice Snacks Item 199,Grocery,Snacks,BluePeak,SUP032,131.81,147.79,0.16,True
+SKU00200,MetroChoice Audio Item 200,Electronics,Audio,Nova,SUP050,4833.7,5744.57,0.16,True
+SKU00201,MetroChoice Fresh Produce Item 201,Grocery,Fresh Produce,Amani,SUP011,207.09,257.85,0.16,True
+SKU00202,SunVale Bedding Item 202,Home & Living,Bedding,Nova,SUP041,228.08,329.2,0.16,True
+SKU00203,Harvest Accessories Item 203,Electronics,Accessories,Rafiki,SUP025,2736.89,3051.98,0.16,True
+SKU00204,AfriPure Beverages Item 204,Grocery,Beverages,Harvest,SUP056,88.47,97.93,0.16,True
+SKU00205,Rafiki Phones Item 205,Electronics,Phones,Harvest,SUP057,6315.74,6841.84,0.16,False
+SKU00206,SunVale Skin Care Item 206,Personal Care,Skin Care,Kifaru,SUP004,218.31,268.45,0.16,True
+SKU00207,Rafiki Menswear Item 207,Fashion,Menswear,Kifaru,SUP018,365.25,434.3,0.16,True
+SKU00208,BluePeak Hair Care Item 208,Personal Care,Hair Care,SunVale,SUP042,69.71,111.47,0.16,True
+SKU00209,Kifaru Skin Care Item 209,Personal Care,Skin Care,BluePeak,SUP024,125.63,137.51,0.16,True
+SKU00210,MetroChoice Menswear Item 210,Fashion,Menswear,Rafiki,SUP031,521.83,588.89,0.16,True
+SKU00211,AfriPure Staples Item 211,Grocery,Staples,Rafiki,SUP015,453.63,610.66,0.16,True
+SKU00212,Nova Footwear Item 212,Fashion,Footwear,Rafiki,SUP029,1733.37,1957.66,0.16,True
+SKU00213,MetroChoice Hair Care Item 213,Personal Care,Hair Care,BluePeak,SUP016,89.79,141.74,0.16,False
+SKU00214,BluePeak Oral Care Item 214,Personal Care,Oral Care,Amani,SUP052,329.53,497.13,0.16,True
+SKU00215,BluePeak Computing Item 215,Electronics,Computing,Harvest,SUP043,4693.87,5227.86,0.16,True
+SKU00216,Kifaru Kitchenware Item 216,Home & Living,Kitchenware,Amani,SUP023,619.13,801.75,0.16,True
+SKU00217,BluePeak Kitchenware Item 217,Home & Living,Kitchenware,MetroChoice,SUP005,383.98,443.08,0.16,True
+SKU00218,MetroChoice Footwear Item 218,Fashion,Footwear,Amani,SUP004,134.36,183.58,0.16,True
+SKU00219,SunVale Staples Item 219,Grocery,Staples,MetroChoice,SUP042,101.18,117.12,0.16,False
+SKU00220,BluePeak Beverages Item 220,Grocery,Beverages,Rafiki,SUP023,148.99,232.05,0.16,True
+SKU00221,MetroChoice Cleaning Item 221,Home & Living,Cleaning,SafariLine,SUP040,893.86,996.49,0.16,True
+SKU00222,SunVale Beverages Item 222,Grocery,Beverages,AfriPure,SUP030,97.07,114.39,0.16,True
+SKU00223,MetroChoice Snacks Item 223,Grocery,Snacks,Kifaru,SUP042,51.92,57.66,0.16,True
+SKU00224,Kifaru Oral Care Item 224,Personal Care,Oral Care,MetroChoice,SUP045,214.53,254.63,0.16,True
+SKU00225,Kifaru Menswear Item 225,Fashion,Menswear,MetroChoice,SUP004,228.89,263.49,0.16,True
+SKU00226,Nova Fresh Produce Item 226,Grocery,Fresh Produce,Harvest,SUP044,302.93,403.23,0.16,True
+SKU00227,SunVale Skin Care Item 227,Personal Care,Skin Care,BluePeak,SUP011,199.78,272.84,0.16,True
+SKU00228,Kifaru Fresh Produce Item 228,Grocery,Fresh Produce,Harvest,SUP035,38.98,62.85,0.16,True
+SKU00229,Amani Beverages Item 229,Grocery,Beverages,Rafiki,SUP040,52.53,83.23,0.16,True
+SKU00230,Kifaru Staples Item 230,Grocery,Staples,Kifaru,SUP017,103.64,160.2,0.16,True
+SKU00231,Kifaru Fresh Produce Item 231,Grocery,Fresh Produce,MetroChoice,SUP006,276.57,333.58,0.16,True
+SKU00232,SunVale Beverages Item 232,Grocery,Beverages,MetroChoice,SUP011,182.64,237.71,0.16,True
+SKU00233,Rafiki Audio Item 233,Electronics,Audio,BluePeak,SUP044,10712.76,11846.45,0.16,True
+SKU00234,Harvest Hair Care Item 234,Personal Care,Hair Care,SafariLine,SUP059,285.65,378.65,0.16,True
+SKU00235,AfriPure Snacks Item 235,Grocery,Snacks,AfriPure,SUP001,167.24,253.0,0.16,True
+SKU00236,Amani Fresh Produce Item 236,Grocery,Fresh Produce,SafariLine,SUP036,294.54,321.42,0.16,True
+SKU00237,Kifaru Accessories Item 237,Electronics,Accessories,MetroChoice,SUP025,2651.93,2840.11,0.16,True
+SKU00238,Kifaru Snacks Item 238,Grocery,Snacks,MetroChoice,SUP032,96.0,106.93,0.16,True
+SKU00239,SunVale Beverages Item 239,Grocery,Beverages,Amani,SUP054,175.91,257.44,0.16,True
+SKU00240,SafariLine Snacks Item 240,Grocery,Snacks,AfriPure,SUP058,167.8,238.61,0.16,True
+SKU00241,SunVale Bedding Item 241,Home & Living,Bedding,Amani,SUP009,794.86,889.64,0.16,True
+SKU00242,Rafiki Menswear Item 242,Fashion,Menswear,SafariLine,SUP044,1351.96,1921.35,0.16,True
+SKU00243,AfriPure Baby Care Item 243,Personal Care,Baby Care,AfriPure,SUP015,220.49,341.47,0.16,True
+SKU00244,Nova Accessories Item 244,Electronics,Accessories,SunVale,SUP040,2953.62,3428.87,0.16,True
+SKU00245,Amani Baby Care Item 245,Personal Care,Baby Care,Rafiki,SUP015,177.33,206.36,0.16,True
+SKU00246,AfriPure Cleaning Item 246,Home & Living,Cleaning,Harvest,SUP053,636.69,954.92,0.16,True
+SKU00247,Nova Womenswear Item 247,Fashion,Womenswear,Harvest,SUP006,436.43,689.28,0.16,True
+SKU00248,Kifaru Kitchenware Item 248,Home & Living,Kitchenware,Kifaru,SUP055,1150.35,1648.38,0.16,True
+SKU00249,Kifaru Small Appliances Item 249,Home & Living,Small Appliances,BluePeak,SUP032,2996.1,4684.43,0.16,True
+SKU00250,Rafiki Baby Care Item 250,Personal Care,Baby Care,Rafiki,SUP050,329.1,380.42,0.16,True
+SKU00251,SafariLine Staples Item 251,Grocery,Staples,AfriPure,SUP026,871.47,1205.57,0.16,True
+SKU00252,Rafiki Kitchenware Item 252,Home & Living,Kitchenware,AfriPure,SUP013,1107.77,1222.59,0.16,True
+SKU00253,BluePeak Bedding Item 253,Home & Living,Bedding,Harvest,SUP042,438.57,657.51,0.16,True
+SKU00254,MetroChoice Dairy Item 254,Grocery,Dairy,SunVale,SUP032,95.81,113.03,0.16,True
+SKU00255,Kifaru Snacks Item 255,Grocery,Snacks,Rafiki,SUP031,100.24,130.78,0.16,True
+SKU00256,MetroChoice Snacks Item 256,Grocery,Snacks,Kifaru,SUP024,96.88,114.11,0.16,True
+SKU00257,Nova Small Appliances Item 257,Home & Living,Small Appliances,BluePeak,SUP047,723.92,848.37,0.16,True
+SKU00258,SunVale Womenswear Item 258,Fashion,Womenswear,Harvest,SUP026,359.68,571.35,0.16,True
+SKU00259,BluePeak Computing Item 259,Electronics,Computing,BluePeak,SUP051,4512.33,5394.76,0.16,False
+SKU00260,Nova Skin Care Item 260,Personal Care,Skin Care,Rafiki,SUP049,383.64,460.0,0.16,False
+SKU00261,Nova Small Appliances Item 261,Home & Living,Small Appliances,AfriPure,SUP017,504.37,692.98,0.16,True
+SKU00262,BluePeak Beverages Item 262,Grocery,Beverages,SafariLine,SUP038,169.95,200.39,0.16,True
+SKU00263,Harvest Phones Item 263,Electronics,Phones,MetroChoice,SUP046,5416.58,6190.58,0.16,True
+SKU00264,BluePeak Beverages Item 264,Grocery,Beverages,AfriPure,SUP055,51.84,79.97,0.16,True
+SKU00265,Kifaru Fresh Produce Item 265,Grocery,Fresh Produce,AfriPure,SUP017,327.07,453.67,0.16,True
+SKU00266,Harvest Beverages Item 266,Grocery,Beverages,MetroChoice,SUP053,178.46,262.02,0.16,True
+SKU00267,Nova Staples Item 267,Grocery,Staples,Nova,SUP002,113.22,132.05,0.16,True
+SKU00268,MetroChoice Kidswear Item 268,Fashion,Kidswear,MetroChoice,SUP009,250.9,361.34,0.16,True
+SKU00269,AfriPure Footwear Item 269,Fashion,Footwear,BluePeak,SUP046,518.15,589.48,0.16,True
+SKU00270,BluePeak Accessories Item 270,Electronics,Accessories,MetroChoice,SUP055,1597.71,1698.92,0.16,True
+SKU00271,Nova Kitchenware Item 271,Home & Living,Kitchenware,Kifaru,SUP055,726.9,998.09,0.16,True
+SKU00272,Kifaru Bedding Item 272,Home & Living,Bedding,Harvest,SUP055,378.07,436.47,0.16,True
+SKU00273,Kifaru Baby Care Item 273,Personal Care,Baby Care,AfriPure,SUP057,299.89,414.54,0.16,True
+SKU00274,BluePeak Hair Care Item 274,Personal Care,Hair Care,SafariLine,SUP035,274.84,304.43,0.16,True
+SKU00275,AfriPure Beverages Item 275,Grocery,Beverages,Kifaru,SUP058,466.58,633.13,0.16,True
+SKU00276,SunVale Cleaning Item 276,Home & Living,Cleaning,SunVale,SUP009,212.68,339.93,0.16,True
+SKU00277,Harvest Womenswear Item 277,Fashion,Womenswear,MetroChoice,SUP033,301.23,428.74,0.16,True
+SKU00278,Harvest Baby Care Item 278,Personal Care,Baby Care,Amani,SUP055,779.46,889.45,0.16,True
+SKU00279,AfriPure Fresh Produce Item 279,Grocery,Fresh Produce,BluePeak,SUP010,434.71,481.34,0.16,True
+SKU00280,Nova Beverages Item 280,Grocery,Beverages,SunVale,SUP028,134.92,202.52,0.16,True
+SKU00281,Amani Beverages Item 281,Grocery,Beverages,AfriPure,SUP016,146.75,194.47,0.16,True
+SKU00282,Nova Accessories Item 282,Electronics,Accessories,SafariLine,SUP021,1984.54,2338.1,0.16,True
+SKU00283,SunVale Phones Item 283,Electronics,Phones,Rafiki,SUP027,3852.55,4296.79,0.16,True
+SKU00284,Amani Computing Item 284,Electronics,Computing,SunVale,SUP001,6256.95,7125.81,0.16,True
+SKU00285,Nova Fresh Produce Item 285,Grocery,Fresh Produce,MetroChoice,SUP046,89.87,110.89,0.16,True
+SKU00286,SunVale Skin Care Item 286,Personal Care,Skin Care,Rafiki,SUP055,179.37,281.57,0.16,True
+SKU00287,MetroChoice Computing Item 287,Electronics,Computing,BluePeak,SUP055,5143.97,5863.91,0.16,True
+SKU00288,MetroChoice Staples Item 288,Grocery,Staples,Nova,SUP046,107.24,157.03,0.16,True
+SKU00289,Nova Kitchenware Item 289,Home & Living,Kitchenware,Nova,SUP028,246.24,321.11,0.16,True
+SKU00290,Nova Fresh Produce Item 290,Grocery,Fresh Produce,Kifaru,SUP039,201.32,246.03,0.16,True
+SKU00291,Rafiki Phones Item 291,Electronics,Phones,Harvest,SUP004,2997.91,3450.23,0.16,True
+SKU00292,AfriPure Skin Care Item 292,Personal Care,Skin Care,Harvest,SUP051,215.82,289.88,0.16,True
+SKU00293,Rafiki Snacks Item 293,Grocery,Snacks,BluePeak,SUP034,94.67,128.16,0.16,True
+SKU00294,MetroChoice Accessories Item 294,Electronics,Accessories,Rafiki,SUP044,6505.36,6909.87,0.16,True
+SKU00295,Nova Footwear Item 295,Fashion,Footwear,SafariLine,SUP015,2990.94,3803.67,0.16,True
+SKU00296,AfriPure Staples Item 296,Grocery,Staples,MetroChoice,SUP026,67.85,88.35,0.16,True
+SKU00297,Rafiki Bedding Item 297,Home & Living,Bedding,MetroChoice,SUP027,855.8,1005.13,0.16,True
+SKU00298,MetroChoice Kitchenware Item 298,Home & Living,Kitchenware,Kifaru,SUP041,431.55,668.94,0.16,False
+SKU00299,SunVale Dairy Item 299,Grocery,Dairy,AfriPure,SUP026,84.12,109.87,0.16,True
+SKU00300,Harvest Kidswear Item 300,Fashion,Kidswear,Amani,SUP008,382.79,430.33,0.16,True
+SKU00301,AfriPure Dairy Item 301,Grocery,Dairy,MetroChoice,SUP036,651.83,830.87,0.16,True
+SKU00302,Rafiki Dairy Item 302,Grocery,Dairy,Kifaru,SUP012,168.9,207.95,0.16,True
+SKU00303,SafariLine Beverages Item 303,Grocery,Beverages,SunVale,SUP033,102.1,151.34,0.16,True
+SKU00304,Harvest Fresh Produce Item 304,Grocery,Fresh Produce,SafariLine,SUP058,103.34,142.71,0.16,True
+SKU00305,MetroChoice Kidswear Item 305,Fashion,Kidswear,BluePeak,SUP038,622.85,853.59,0.16,True
+SKU00306,Harvest Footwear Item 306,Fashion,Footwear,Amani,SUP059,966.96,1151.62,0.16,True
+SKU00307,Harvest Bedding Item 307,Home & Living,Bedding,Harvest,SUP058,349.76,423.39,0.16,True
+SKU00308,Harvest Kitchenware Item 308,Home & Living,Kitchenware,AfriPure,SUP038,802.53,894.72,0.16,True
+SKU00309,SafariLine Beverages Item 309,Grocery,Beverages,Harvest,SUP037,259.07,292.03,0.16,True
+SKU00310,SafariLine Beverages Item 310,Grocery,Beverages,SunVale,SUP038,92.16,133.63,0.16,True
+SKU00311,Amani Menswear Item 311,Fashion,Menswear,Kifaru,SUP021,435.8,660.37,0.16,True
+SKU00312,Kifaru Kitchenware Item 312,Home & Living,Kitchenware,Nova,SUP059,393.91,522.09,0.16,True
+SKU00313,SunVale Kidswear Item 313,Fashion,Kidswear,AfriPure,SUP003,598.74,658.45,0.16,True
+SKU00314,Nova Fresh Produce Item 314,Grocery,Fresh Produce,Harvest,SUP014,166.17,202.15,0.16,True
+SKU00315,Amani Cleaning Item 315,Home & Living,Cleaning,AfriPure,SUP003,770.85,934.18,0.16,True
+SKU00316,Kifaru Fresh Produce Item 316,Grocery,Fresh Produce,Nova,SUP046,76.62,107.88,0.16,True
+SKU00317,Nova Dairy Item 317,Grocery,Dairy,Harvest,SUP019,138.01,210.37,0.16,True
+SKU00318,SunVale Bedding Item 318,Home & Living,Bedding,SunVale,SUP051,1484.0,1662.08,0.16,False
+SKU00319,Rafiki Fresh Produce Item 319,Grocery,Fresh Produce,SafariLine,SUP025,96.96,121.38,0.16,True
+SKU00320,Amani Womenswear Item 320,Fashion,Womenswear,MetroChoice,SUP058,252.46,385.74,0.16,True
+SKU00321,Harvest Womenswear Item 321,Fashion,Womenswear,Amani,SUP008,711.3,906.58,0.16,True
+SKU00322,Kifaru Audio Item 322,Electronics,Audio,BluePeak,SUP060,4507.76,5052.85,0.16,True
+SKU00323,Kifaru Kitchenware Item 323,Home & Living,Kitchenware,SafariLine,SUP052,1586.91,1881.52,0.16,True
+SKU00324,Harvest Skin Care Item 324,Personal Care,Skin Care,SunVale,SUP021,480.56,570.32,0.16,True
+SKU00325,Amani Phones Item 325,Electronics,Phones,MetroChoice,SUP030,4591.44,5486.04,0.16,True
+SKU00326,Nova Snacks Item 326,Grocery,Snacks,BluePeak,SUP026,78.55,86.04,0.16,True
+SKU00327,Amani Phones Item 327,Electronics,Phones,Rafiki,SUP048,2378.88,2692.28,0.16,True
+SKU00328,Rafiki Staples Item 328,Grocery,Staples,Nova,SUP028,163.67,205.99,0.16,True
+SKU00329,BluePeak Beverages Item 329,Grocery,Beverages,Harvest,SUP046,95.01,135.5,0.16,True
+SKU00330,SafariLine Beverages Item 330,Grocery,Beverages,Amani,SUP013,112.12,156.82,0.16,True
+SKU00331,Amani Menswear Item 331,Fashion,Menswear,Amani,SUP003,107.05,160.21,0.16,True
+SKU00332,Kifaru Hair Care Item 332,Personal Care,Hair Care,Nova,SUP002,339.84,382.01,0.16,True
+SKU00333,AfriPure Baby Care Item 333,Personal Care,Baby Care,SafariLine,SUP031,567.3,717.85,0.16,False
+SKU00334,SafariLine Womenswear Item 334,Fashion,Womenswear,AfriPure,SUP009,638.19,882.81,0.16,True
+SKU00335,Nova Fresh Produce Item 335,Grocery,Fresh Produce,MetroChoice,SUP054,236.67,372.49,0.16,True
+SKU00336,Kifaru Cleaning Item 336,Home & Living,Cleaning,BluePeak,SUP049,751.64,1163.19,0.16,True
+SKU00337,Nova Skin Care Item 337,Personal Care,Skin Care,MetroChoice,SUP045,116.38,167.89,0.16,True
+SKU00338,SunVale Kitchenware Item 338,Home & Living,Kitchenware,Kifaru,SUP023,1132.73,1280.58,0.16,True
+SKU00339,SafariLine Beverages Item 339,Grocery,Beverages,Harvest,SUP035,46.34,51.96,0.16,True
+SKU00340,SafariLine Staples Item 340,Grocery,Staples,Nova,SUP037,180.38,235.65,0.16,True
+SKU00341,Nova Kitchenware Item 341,Home & Living,Kitchenware,Harvest,SUP026,247.03,307.65,0.16,True
+SKU00342,AfriPure Phones Item 342,Electronics,Phones,Rafiki,SUP048,1855.65,2050.08,0.16,True
+SKU00343,BluePeak Audio Item 343,Electronics,Audio,Harvest,SUP043,1597.17,1722.95,0.16,False
+SKU00344,Harvest Baby Care Item 344,Personal Care,Baby Care,SafariLine,SUP055,253.94,326.69,0.16,True
+SKU00345,SunVale Fresh Produce Item 345,Grocery,Fresh Produce,SunVale,SUP043,144.87,182.87,0.16,True
+SKU00346,SafariLine Computing Item 346,Electronics,Computing,Amani,SUP026,4295.69,4744.55,0.16,True
+SKU00347,AfriPure Cleaning Item 347,Home & Living,Cleaning,BluePeak,SUP055,231.73,316.47,0.16,True
+SKU00348,SunVale Womenswear Item 348,Fashion,Womenswear,Rafiki,SUP023,317.05,364.26,0.16,True
+SKU00349,SafariLine Oral Care Item 349,Personal Care,Oral Care,Harvest,SUP005,179.37,238.41,0.16,True
+SKU00350,Nova Dairy Item 350,Grocery,Dairy,Kifaru,SUP025,105.99,127.44,0.16,True
+SKU00351,AfriPure Dairy Item 351,Grocery,Dairy,Amani,SUP024,49.81,55.85,0.16,True
+SKU00352,Rafiki Fresh Produce Item 352,Grocery,Fresh Produce,Amani,SUP011,276.31,413.78,0.16,True
+SKU00353,SunVale Baby Care Item 353,Personal Care,Baby Care,Rafiki,SUP021,161.04,240.58,0.16,True
+SKU00354,MetroChoice Menswear Item 354,Fashion,Menswear,SafariLine,SUP053,709.07,918.55,0.16,True
+SKU00355,Kifaru Womenswear Item 355,Fashion,Womenswear,Nova,SUP021,798.16,1142.62,0.16,True
+SKU00356,MetroChoice Womenswear Item 356,Fashion,Womenswear,MetroChoice,SUP029,278.67,406.0,0.16,True
+SKU00357,Kifaru Snacks Item 357,Grocery,Snacks,Kifaru,SUP013,44.07,69.46,0.16,True
+SKU00358,SunVale Fresh Produce Item 358,Grocery,Fresh Produce,BluePeak,SUP027,178.26,258.25,0.16,True
+SKU00359,Amani Skin Care Item 359,Personal Care,Skin Care,AfriPure,SUP017,152.77,231.51,0.16,True
+SKU00360,BluePeak Kitchenware Item 360,Home & Living,Kitchenware,SunVale,SUP046,534.02,680.35,0.16,True
+SKU00361,MetroChoice Skin Care Item 361,Personal Care,Skin Care,AfriPure,SUP059,70.86,113.32,0.16,True
+SKU00362,Kifaru Computing Item 362,Electronics,Computing,Nova,SUP016,3276.94,3651.59,0.16,True
+SKU00363,SafariLine Accessories Item 363,Electronics,Accessories,Amani,SUP034,5506.81,5815.26,0.16,True
+SKU00364,Nova Dairy Item 364,Grocery,Dairy,Kifaru,SUP039,145.53,204.43,0.16,True
+SKU00365,SunVale Beverages Item 365,Grocery,Beverages,Amani,SUP014,68.55,98.83,0.16,True
+SKU00366,Harvest Kidswear Item 366,Fashion,Kidswear,MetroChoice,SUP044,153.43,244.34,0.16,True
+SKU00367,BluePeak Kitchenware Item 367,Home & Living,Kitchenware,MetroChoice,SUP041,509.48,581.04,0.16,True
+SKU00368,SunVale Kidswear Item 368,Fashion,Kidswear,MetroChoice,SUP034,624.69,681.5,0.16,True
+SKU00369,BluePeak Kitchenware Item 369,Home & Living,Kitchenware,SafariLine,SUP056,463.74,510.77,0.16,True
+SKU00370,Harvest Baby Care Item 370,Personal Care,Baby Care,Rafiki,SUP046,126.91,199.17,0.16,True
+SKU00371,SunVale Kitchenware Item 371,Home & Living,Kitchenware,SunVale,SUP050,689.54,929.44,0.16,True
+SKU00372,Harvest Accessories Item 372,Electronics,Accessories,Rafiki,SUP058,9306.64,10248.64,0.16,True
+SKU00373,Kifaru Computing Item 373,Electronics,Computing,BluePeak,SUP032,3158.07,3459.92,0.16,True
+SKU00374,BluePeak Hair Care Item 374,Personal Care,Hair Care,MetroChoice,SUP014,80.09,119.76,0.16,True
+SKU00375,MetroChoice Womenswear Item 375,Fashion,Womenswear,Kifaru,SUP054,860.34,965.0,0.16,True
+SKU00376,SafariLine Kitchenware Item 376,Home & Living,Kitchenware,Harvest,SUP044,528.59,700.86,0.16,True
+SKU00377,SunVale Womenswear Item 377,Fashion,Womenswear,MetroChoice,SUP049,203.66,235.12,0.16,True
+SKU00378,BluePeak Small Appliances Item 378,Home & Living,Small Appliances,SunVale,SUP012,903.75,988.84,0.16,True
+SKU00379,Amani Accessories Item 379,Electronics,Accessories,Rafiki,SUP015,3623.42,4013.91,0.16,True
+SKU00380,Rafiki Kitchenware Item 380,Home & Living,Kitchenware,Rafiki,SUP044,917.32,1413.1,0.16,True
+SKU00381,AfriPure Skin Care Item 381,Personal Care,Skin Care,BluePeak,SUP012,100.25,119.79,0.16,True
+SKU00382,AfriPure Snacks Item 382,Grocery,Snacks,Kifaru,SUP051,118.19,188.77,0.16,True
+SKU00383,MetroChoice Dairy Item 383,Grocery,Dairy,Rafiki,SUP049,65.35,100.29,0.16,True
+SKU00384,SunVale Fresh Produce Item 384,Grocery,Fresh Produce,Nova,SUP003,97.27,141.08,0.16,True
+SKU00385,AfriPure Womenswear Item 385,Fashion,Womenswear,SunVale,SUP027,367.79,517.59,0.16,True
+SKU00386,Nova Bedding Item 386,Home & Living,Bedding,Kifaru,SUP040,400.03,490.89,0.16,True
+SKU00387,SafariLine Oral Care Item 387,Personal Care,Oral Care,Amani,SUP037,97.44,122.57,0.16,True
+SKU00388,Amani Dairy Item 388,Grocery,Dairy,SunVale,SUP055,246.05,341.94,0.16,True
+SKU00389,Amani Fresh Produce Item 389,Grocery,Fresh Produce,Harvest,SUP046,187.24,235.35,0.16,True
+SKU00390,Nova Phones Item 390,Electronics,Phones,Kifaru,SUP003,10390.36,11043.38,0.16,True
+SKU00391,Nova Kidswear Item 391,Fashion,Kidswear,MetroChoice,SUP028,95.42,149.23,0.16,True
+SKU00392,Amani Audio Item 392,Electronics,Audio,Kifaru,SUP057,8491.65,9342.52,0.16,True
+SKU00393,BluePeak Skin Care Item 393,Personal Care,Skin Care,Harvest,SUP055,201.04,321.79,0.16,True
+SKU00394,MetroChoice Phones Item 394,Electronics,Phones,Nova,SUP059,3696.46,3984.99,0.16,True
+SKU00395,Amani Kidswear Item 395,Fashion,Kidswear,AfriPure,SUP025,697.49,916.59,0.16,True
+SKU00396,SunVale Hair Care Item 396,Personal Care,Hair Care,AfriPure,SUP047,591.66,722.34,0.16,True
+SKU00397,MetroChoice Fresh Produce Item 397,Grocery,Fresh Produce,Harvest,SUP015,142.6,167.58,0.16,True
+SKU00398,Kifaru Baby Care Item 398,Personal Care,Baby Care,SafariLine,SUP045,170.43,268.68,0.16,True
+SKU00399,Rafiki Baby Care Item 399,Personal Care,Baby Care,Kifaru,SUP006,523.7,740.59,0.16,True
+SKU00400,Amani Phones Item 400,Electronics,Phones,SunVale,SUP058,1747.0,1995.69,0.16,True
+SKU00401,Kifaru Staples Item 401,Grocery,Staples,AfriPure,SUP032,715.97,928.51,0.16,False
+SKU00402,Harvest Footwear Item 402,Fashion,Footwear,SafariLine,SUP011,540.06,699.88,0.16,True
+SKU00403,Amani Baby Care Item 403,Personal Care,Baby Care,MetroChoice,SUP042,437.47,477.81,0.16,True
+SKU00404,Kifaru Phones Item 404,Electronics,Phones,Amani,SUP038,4229.77,4628.95,0.16,False
+SKU00405,Nova Accessories Item 405,Electronics,Accessories,MetroChoice,SUP029,4711.33,5231.88,0.16,True
+SKU00406,SunVale Accessories Item 406,Electronics,Accessories,Kifaru,SUP058,7051.91,8383.23,0.16,True
+SKU00407,Kifaru Dairy Item 407,Grocery,Dairy,Rafiki,SUP041,284.24,365.94,0.16,False
+SKU00408,Kifaru Fresh Produce Item 408,Grocery,Fresh Produce,Harvest,SUP052,214.13,244.78,0.16,True
+SKU00409,SunVale Audio Item 409,Electronics,Audio,Rafiki,SUP007,3506.43,4117.03,0.16,True
+SKU00410,MetroChoice Cleaning Item 410,Home & Living,Cleaning,Kifaru,SUP006,556.49,839.93,0.16,True
+SKU00411,SunVale Kidswear Item 411,Fashion,Kidswear,BluePeak,SUP041,473.3,595.13,0.16,True
+SKU00412,SunVale Kidswear Item 412,Fashion,Kidswear,Harvest,SUP004,427.02,684.89,0.16,True
+SKU00413,SunVale Staples Item 413,Grocery,Staples,Nova,SUP031,126.29,196.19,0.16,True
+SKU00414,SunVale Womenswear Item 414,Fashion,Womenswear,MetroChoice,SUP053,766.61,1076.34,0.16,True
+SKU00415,SafariLine Snacks Item 415,Grocery,Snacks,Amani,SUP016,47.53,59.16,0.16,True
+SKU00416,BluePeak Staples Item 416,Grocery,Staples,Rafiki,SUP052,171.83,217.43,0.16,True
+SKU00417,SunVale Womenswear Item 417,Fashion,Womenswear,AfriPure,SUP006,422.18,544.99,0.16,True
+SKU00418,Kifaru Kidswear Item 418,Fashion,Kidswear,SunVale,SUP023,324.19,425.83,0.16,True
+SKU00419,MetroChoice Staples Item 419,Grocery,Staples,Rafiki,SUP037,117.54,159.14,0.16,True
+SKU00420,Kifaru Fresh Produce Item 420,Grocery,Fresh Produce,AfriPure,SUP059,336.57,405.05,0.16,True
+SKU00421,Amani Fresh Produce Item 421,Grocery,Fresh Produce,AfriPure,SUP013,115.67,164.28,0.16,True
+SKU00422,AfriPure Snacks Item 422,Grocery,Snacks,SunVale,SUP028,182.93,265.54,0.16,True
+SKU00423,AfriPure Cleaning Item 423,Home & Living,Cleaning,Amani,SUP016,1021.98,1155.23,0.16,True
+SKU00424,SunVale Beverages Item 424,Grocery,Beverages,Nova,SUP056,202.57,231.28,0.16,True
+SKU00425,MetroChoice Snacks Item 425,Grocery,Snacks,AfriPure,SUP017,78.24,105.0,0.16,True
+SKU00426,Harvest Computing Item 426,Electronics,Computing,BluePeak,SUP031,2630.2,2982.37,0.16,True
+SKU00427,Kifaru Oral Care Item 427,Personal Care,Oral Care,Nova,SUP024,980.04,1310.63,0.16,True
+SKU00428,Nova Menswear Item 428,Fashion,Menswear,MetroChoice,SUP045,390.7,461.72,0.16,True
+SKU00429,Rafiki Beverages Item 429,Grocery,Beverages,Rafiki,SUP004,128.91,197.4,0.16,True
+SKU00430,SafariLine Hair Care Item 430,Personal Care,Hair Care,Kifaru,SUP054,271.53,310.25,0.16,True
+SKU00431,BluePeak Dairy Item 431,Grocery,Dairy,Kifaru,SUP030,124.86,148.77,0.16,True
+SKU00432,SafariLine Bedding Item 432,Home & Living,Bedding,BluePeak,SUP026,2191.0,2489.23,0.16,True
+SKU00433,Nova Bedding Item 433,Home & Living,Bedding,Nova,SUP001,164.39,261.9,0.16,True
+SKU00434,BluePeak Audio Item 434,Electronics,Audio,Nova,SUP012,8778.31,10397.14,0.16,False
+SKU00435,Rafiki Baby Care Item 435,Personal Care,Baby Care,BluePeak,SUP043,278.54,356.98,0.16,True
+SKU00436,SunVale Beverages Item 436,Grocery,Beverages,AfriPure,SUP056,44.72,68.78,0.16,True
+SKU00437,Rafiki Beverages Item 437,Grocery,Beverages,BluePeak,SUP056,303.71,334.24,0.16,True
+SKU00438,AfriPure Womenswear Item 438,Fashion,Womenswear,Amani,SUP059,1186.73,1334.1,0.16,True
+SKU00439,MetroChoice Staples Item 439,Grocery,Staples,Amani,SUP043,77.29,111.02,0.16,True
+SKU00440,BluePeak Womenswear Item 440,Fashion,Womenswear,Rafiki,SUP026,386.24,447.73,0.16,True
+SKU00441,MetroChoice Baby Care Item 441,Personal Care,Baby Care,Harvest,SUP032,555.83,746.59,0.16,True
+SKU00442,Harvest Menswear Item 442,Fashion,Menswear,Kifaru,SUP035,180.09,286.72,0.16,True
+SKU00443,Amani Kitchenware Item 443,Home & Living,Kitchenware,Kifaru,SUP005,496.29,586.36,0.16,True
+SKU00444,BluePeak Audio Item 444,Electronics,Audio,SunVale,SUP034,5094.99,5421.04,0.16,True
+SKU00445,Amani Kidswear Item 445,Fashion,Kidswear,Harvest,SUP052,814.0,1058.37,0.16,False
+SKU00446,BluePeak Beverages Item 446,Grocery,Beverages,SunVale,SUP052,123.5,177.73,0.16,True
+SKU00447,BluePeak Snacks Item 447,Grocery,Snacks,Rafiki,SUP060,118.98,157.57,0.16,True
+SKU00448,MetroChoice Beverages Item 448,Grocery,Beverages,Amani,SUP024,640.59,760.96,0.16,True
+SKU00449,Kifaru Cleaning Item 449,Home & Living,Cleaning,Harvest,SUP013,1244.11,1970.02,0.16,True
+SKU00450,AfriPure Dairy Item 450,Grocery,Dairy,SunVale,SUP060,95.15,124.54,0.16,True
+SKU00451,Rafiki Small Appliances Item 451,Home & Living,Small Appliances,SunVale,SUP045,409.43,502.56,0.16,True
+SKU00452,BluePeak Kidswear Item 452,Fashion,Kidswear,Nova,SUP027,347.31,387.62,0.16,True
+SKU00453,AfriPure Kidswear Item 453,Fashion,Kidswear,Rafiki,SUP004,576.57,834.92,0.16,True
+SKU00454,Harvest Cleaning Item 454,Home & Living,Cleaning,Kifaru,SUP018,488.77,551.3,0.16,True
+SKU00455,Nova Cleaning Item 455,Home & Living,Cleaning,MetroChoice,SUP058,483.71,777.57,0.16,True
+SKU00456,Amani Beverages Item 456,Grocery,Beverages,MetroChoice,SUP034,87.6,134.11,0.16,True
+SKU00457,BluePeak Cleaning Item 457,Home & Living,Cleaning,Kifaru,SUP022,876.77,1134.0,0.16,True
+SKU00458,Nova Staples Item 458,Grocery,Staples,SafariLine,SUP058,376.76,457.22,0.16,True
+SKU00459,Harvest Accessories Item 459,Electronics,Accessories,MetroChoice,SUP020,1714.79,1915.67,0.16,True
+SKU00460,Kifaru Staples Item 460,Grocery,Staples,Kifaru,SUP054,153.17,219.97,0.16,True
+SKU00461,MetroChoice Skin Care Item 461,Personal Care,Skin Care,AfriPure,SUP042,165.92,184.71,0.16,True
+SKU00462,MetroChoice Baby Care Item 462,Personal Care,Baby Care,Rafiki,SUP016,355.62,552.72,0.16,True
+SKU00463,Harvest Bedding Item 463,Home & Living,Bedding,Harvest,SUP033,976.39,1133.28,0.16,True
+SKU00464,MetroChoice Kidswear Item 464,Fashion,Kidswear,Rafiki,SUP041,297.22,443.17,0.16,True
+SKU00465,Harvest Staples Item 465,Grocery,Staples,AfriPure,SUP036,106.73,154.35,0.16,True
+SKU00466,SafariLine Fresh Produce Item 466,Grocery,Fresh Produce,SafariLine,SUP026,169.99,216.64,0.16,True
+SKU00467,Amani Skin Care Item 467,Personal Care,Skin Care,MetroChoice,SUP021,171.39,208.97,0.16,True
+SKU00468,Kifaru Baby Care Item 468,Personal Care,Baby Care,Nova,SUP054,469.06,622.47,0.16,True
+SKU00469,Harvest Footwear Item 469,Fashion,Footwear,Kifaru,SUP042,123.89,186.84,0.16,True
+SKU00470,Rafiki Baby Care Item 470,Personal Care,Baby Care,Harvest,SUP012,239.81,309.65,0.16,True
+SKU00471,Amani Womenswear Item 471,Fashion,Womenswear,SunVale,SUP014,420.35,479.61,0.16,True
+SKU00472,Harvest Staples Item 472,Grocery,Staples,SunVale,SUP057,126.11,141.84,0.16,False
+SKU00473,SunVale Cleaning Item 473,Home & Living,Cleaning,AfriPure,SUP045,737.9,1096.55,0.16,True
+SKU00474,SafariLine Fresh Produce Item 474,Grocery,Fresh Produce,BluePeak,SUP034,39.73,62.28,0.16,True
+SKU00475,Rafiki Bedding Item 475,Home & Living,Bedding,Harvest,SUP026,1039.39,1631.8,0.16,True
+SKU00476,Amani Womenswear Item 476,Fashion,Womenswear,Kifaru,SUP046,2895.35,3241.97,0.16,True
+SKU00477,Nova Snacks Item 477,Grocery,Snacks,Rafiki,SUP002,506.38,669.47,0.16,True
+SKU00478,Harvest Snacks Item 478,Grocery,Snacks,Amani,SUP035,376.78,481.16,0.16,True
+SKU00479,BluePeak Hair Care Item 479,Personal Care,Hair Care,SafariLine,SUP048,276.17,402.2,0.16,True
+SKU00480,Kifaru Fresh Produce Item 480,Grocery,Fresh Produce,SunVale,SUP018,196.13,254.66,0.16,True
+SKU00481,MetroChoice Bedding Item 481,Home & Living,Bedding,MetroChoice,SUP054,348.01,406.71,0.16,True
+SKU00482,AfriPure Dairy Item 482,Grocery,Dairy,Nova,SUP008,102.43,153.76,0.16,True
+SKU00483,Rafiki Baby Care Item 483,Personal Care,Baby Care,BluePeak,SUP044,310.38,455.11,0.16,True
+SKU00484,Rafiki Skin Care Item 484,Personal Care,Skin Care,BluePeak,SUP023,166.64,210.38,0.16,True
+SKU00485,Kifaru Footwear Item 485,Fashion,Footwear,Amani,SUP039,560.07,829.56,0.16,True
+SKU00486,SafariLine Kidswear Item 486,Fashion,Kidswear,Harvest,SUP054,617.43,730.35,0.16,True
+SKU00487,SafariLine Skin Care Item 487,Personal Care,Skin Care,SunVale,SUP031,225.34,249.2,0.16,True
+SKU00488,BluePeak Staples Item 488,Grocery,Staples,Rafiki,SUP028,116.4,140.62,0.16,False
+SKU00489,BluePeak Cleaning Item 489,Home & Living,Cleaning,AfriPure,SUP004,579.7,698.53,0.16,True
+SKU00490,SunVale Kidswear Item 490,Fashion,Kidswear,Rafiki,SUP011,705.8,921.95,0.16,True
+SKU00491,Nova Beverages Item 491,Grocery,Beverages,AfriPure,SUP053,171.68,188.33,0.16,True
+SKU00492,Amani Audio Item 492,Electronics,Audio,Kifaru,SUP003,1370.9,1563.39,0.16,True
+SKU00493,Amani Bedding Item 493,Home & Living,Bedding,BluePeak,SUP038,920.83,1415.54,0.16,True
+SKU00494,Rafiki Womenswear Item 494,Fashion,Womenswear,AfriPure,SUP040,1009.0,1261.34,0.16,True
+SKU00495,BluePeak Oral Care Item 495,Personal Care,Oral Care,Kifaru,SUP059,161.71,225.9,0.16,True
+SKU00496,SafariLine Staples Item 496,Grocery,Staples,SafariLine,SUP023,329.31,371.77,0.16,True
+SKU00497,Harvest Menswear Item 497,Fashion,Menswear,BluePeak,SUP042,516.38,583.64,0.16,True
+SKU00498,SunVale Dairy Item 498,Grocery,Dairy,SunVale,SUP046,114.74,137.96,0.16,True
+SKU00499,SafariLine Staples Item 499,Grocery,Staples,Nova,SUP046,131.65,178.2,0.16,True
+SKU00500,Nova Dairy Item 500,Grocery,Dairy,AfriPure,SUP057,75.15,116.31,0.16,True
+SKU00501,AfriPure Menswear Item 501,Fashion,Menswear,Amani,SUP019,482.28,557.72,0.16,True
+SKU00502,Kifaru Baby Care Item 502,Personal Care,Baby Care,Rafiki,SUP046,139.58,203.97,0.16,True
+SKU00503,Amani Kidswear Item 503,Fashion,Kidswear,Amani,SUP013,895.6,980.67,0.16,True
+SKU00504,Rafiki Menswear Item 504,Fashion,Menswear,BluePeak,SUP028,908.55,1071.7,0.16,True
+SKU00505,Kifaru Oral Care Item 505,Personal Care,Oral Care,SafariLine,SUP033,268.23,339.01,0.16,True
+SKU00506,AfriPure Kidswear Item 506,Fashion,Kidswear,MetroChoice,SUP032,382.24,495.76,0.16,True
+SKU00507,Kifaru Menswear Item 507,Fashion,Menswear,Nova,SUP052,522.74,733.34,0.16,True
+SKU00508,Amani Accessories Item 508,Electronics,Accessories,Rafiki,SUP010,3432.41,4092.46,0.16,True
+SKU00509,MetroChoice Fresh Produce Item 509,Grocery,Fresh Produce,Amani,SUP040,72.86,90.01,0.16,True
+SKU00510,MetroChoice Beverages Item 510,Grocery,Beverages,Harvest,SUP025,33.19,52.69,0.16,True
+SKU00511,AfriPure Dairy Item 511,Grocery,Dairy,BluePeak,SUP038,74.98,100.16,0.16,True
+SKU00512,Nova Fresh Produce Item 512,Grocery,Fresh Produce,Rafiki,SUP014,67.25,92.91,0.16,True
+SKU00513,Kifaru Snacks Item 513,Grocery,Snacks,BluePeak,SUP055,110.02,161.23,0.16,True
+SKU00514,AfriPure Staples Item 514,Grocery,Staples,SafariLine,SUP048,99.4,156.35,0.16,True
+SKU00515,BluePeak Dairy Item 515,Grocery,Dairy,SafariLine,SUP018,283.52,344.83,0.16,True
+SKU00516,Amani Dairy Item 516,Grocery,Dairy,AfriPure,SUP012,45.61,53.31,0.16,True
+SKU00517,Nova Fresh Produce Item 517,Grocery,Fresh Produce,Harvest,SUP006,246.91,388.19,0.16,True
+SKU00518,Nova Skin Care Item 518,Personal Care,Skin Care,Harvest,SUP039,403.67,488.47,0.16,True
+SKU00519,Harvest Kidswear Item 519,Fashion,Kidswear,BluePeak,SUP055,872.02,1278.63,0.16,True
+SKU00520,Rafiki Oral Care Item 520,Personal Care,Oral Care,Kifaru,SUP035,172.96,207.46,0.16,True
+SKU00521,BluePeak Menswear Item 521,Fashion,Menswear,Rafiki,SUP021,298.6,415.58,0.16,True
+SKU00522,Nova Phones Item 522,Electronics,Phones,Harvest,SUP007,2941.61,3161.61,0.16,True
+SKU00523,BluePeak Phones Item 523,Electronics,Phones,Rafiki,SUP024,5519.22,5855.05,0.16,True
+SKU00524,SafariLine Snacks Item 524,Grocery,Snacks,MetroChoice,SUP006,77.77,101.3,0.16,True
+SKU00525,AfriPure Womenswear Item 525,Fashion,Womenswear,Amani,SUP041,363.54,403.19,0.16,True
+SKU00526,Nova Beverages Item 526,Grocery,Beverages,MetroChoice,SUP011,53.96,76.6,0.16,True
+SKU00527,Kifaru Hair Care Item 527,Personal Care,Hair Care,Rafiki,SUP010,148.34,164.01,0.16,True
+SKU00528,SunVale Staples Item 528,Grocery,Staples,Nova,SUP055,309.08,365.17,0.16,True
+SKU00529,BluePeak Fresh Produce Item 529,Grocery,Fresh Produce,SunVale,SUP020,365.72,413.37,0.16,True
+SKU00530,Harvest Footwear Item 530,Fashion,Footwear,Rafiki,SUP052,500.6,648.38,0.16,True
+SKU00531,SunVale Beverages Item 531,Grocery,Beverages,SunVale,SUP054,85.81,96.62,0.16,True
+SKU00532,Nova Beverages Item 532,Grocery,Beverages,AfriPure,SUP019,278.6,343.52,0.16,True
+SKU00533,Kifaru Beverages Item 533,Grocery,Beverages,SafariLine,SUP053,42.61,51.01,0.16,True
+SKU00534,Rafiki Kidswear Item 534,Fashion,Kidswear,MetroChoice,SUP033,191.64,274.21,0.16,True
+SKU00535,SunVale Snacks Item 535,Grocery,Snacks,Nova,SUP010,124.05,195.0,0.16,True
+SKU00536,Amani Dairy Item 536,Grocery,Dairy,BluePeak,SUP046,133.13,191.17,0.16,True
+SKU00537,Amani Oral Care Item 537,Personal Care,Oral Care,Amani,SUP035,270.13,304.82,0.16,True
+SKU00538,BluePeak Audio Item 538,Electronics,Audio,Harvest,SUP002,1680.11,1793.27,0.16,True
+SKU00539,Kifaru Menswear Item 539,Fashion,Menswear,Rafiki,SUP056,909.27,1283.59,0.16,True
+SKU00540,SafariLine Dairy Item 540,Grocery,Dairy,Harvest,SUP046,167.38,216.93,0.16,True
+SKU00541,MetroChoice Bedding Item 541,Home & Living,Bedding,Harvest,SUP022,843.44,1323.07,0.16,True
+SKU00542,SunVale Accessories Item 542,Electronics,Accessories,Rafiki,SUP039,1769.42,1981.58,0.16,True
+SKU00543,SunVale Audio Item 543,Electronics,Audio,SunVale,SUP015,2415.66,2766.28,0.16,True
+SKU00544,Nova Kitchenware Item 544,Home & Living,Kitchenware,MetroChoice,SUP033,1205.65,1931.76,0.16,False
+SKU00545,Kifaru Staples Item 545,Grocery,Staples,BluePeak,SUP021,146.35,173.07,0.16,True
+SKU00546,Amani Accessories Item 546,Electronics,Accessories,Harvest,SUP025,9706.78,10341.36,0.16,True
+SKU00547,Kifaru Baby Care Item 547,Personal Care,Baby Care,SunVale,SUP012,426.73,564.77,0.16,True
+SKU00548,BluePeak Footwear Item 548,Fashion,Footwear,Kifaru,SUP021,269.14,371.12,0.16,True
+SKU00549,Rafiki Cleaning Item 549,Home & Living,Cleaning,SafariLine,SUP037,1069.85,1469.26,0.16,True
+SKU00550,Rafiki Beverages Item 550,Grocery,Beverages,SafariLine,SUP044,48.86,71.68,0.16,True
+SKU00551,SunVale Kitchenware Item 551,Home & Living,Kitchenware,SunVale,SUP058,171.51,196.49,0.16,True
+SKU00552,AfriPure Cleaning Item 552,Home & Living,Cleaning,AfriPure,SUP038,278.32,312.27,0.16,True
+SKU00553,SunVale Menswear Item 553,Fashion,Menswear,SafariLine,SUP057,262.59,339.09,0.16,True
+SKU00554,Kifaru Dairy Item 554,Grocery,Dairy,AfriPure,SUP046,75.96,84.19,0.16,True
+SKU00555,SunVale Snacks Item 555,Grocery,Snacks,SunVale,SUP042,75.34,98.72,0.16,True
+SKU00556,SunVale Accessories Item 556,Electronics,Accessories,SunVale,SUP025,2873.48,3421.66,0.16,True
+SKU00557,Rafiki Fresh Produce Item 557,Grocery,Fresh Produce,BluePeak,SUP015,80.73,107.01,0.16,True
+SKU00558,SafariLine Womenswear Item 558,Fashion,Womenswear,Rafiki,SUP027,424.66,593.84,0.16,False
+SKU00559,Nova Computing Item 559,Electronics,Computing,SunVale,SUP047,3229.14,3686.36,0.16,True
+SKU00560,Amani Baby Care Item 560,Personal Care,Baby Care,MetroChoice,SUP039,365.61,486.48,0.16,True
+SKU00561,Kifaru Accessories Item 561,Electronics,Accessories,Rafiki,SUP041,2883.07,3308.41,0.16,True
+SKU00562,Nova Dairy Item 562,Grocery,Dairy,BluePeak,SUP028,125.31,155.23,0.16,True
+SKU00563,AfriPure Beverages Item 563,Grocery,Beverages,SunVale,SUP042,194.4,284.87,0.16,True
+SKU00564,BluePeak Small Appliances Item 564,Home & Living,Small Appliances,Amani,SUP050,296.79,386.29,0.16,True
+SKU00565,SunVale Dairy Item 565,Grocery,Dairy,Kifaru,SUP015,61.18,88.14,0.16,True
+SKU00566,MetroChoice Baby Care Item 566,Personal Care,Baby Care,Harvest,SUP046,62.34,81.88,0.16,True
+SKU00567,Harvest Phones Item 567,Electronics,Phones,SunVale,SUP025,2747.41,3038.24,0.16,True
+SKU00568,Nova Kitchenware Item 568,Home & Living,Kitchenware,MetroChoice,SUP051,906.31,1278.45,0.16,True
+SKU00569,SunVale Beverages Item 569,Grocery,Beverages,Amani,SUP060,82.05,120.56,0.16,True
+SKU00570,SafariLine Kitchenware Item 570,Home & Living,Kitchenware,SunVale,SUP008,1731.94,2152.73,0.16,True
+SKU00571,SafariLine Dairy Item 571,Grocery,Dairy,SafariLine,SUP005,143.52,157.67,0.16,True
+SKU00572,Rafiki Snacks Item 572,Grocery,Snacks,SunVale,SUP023,59.57,68.56,0.16,True
+SKU00573,Kifaru Snacks Item 573,Grocery,Snacks,Harvest,SUP046,415.47,459.44,0.16,True
+SKU00574,AfriPure Hair Care Item 574,Personal Care,Hair Care,SunVale,SUP048,173.16,232.45,0.16,True
+SKU00575,Rafiki Dairy Item 575,Grocery,Dairy,SafariLine,SUP037,118.88,136.35,0.16,True
+SKU00576,Nova Baby Care Item 576,Personal Care,Baby Care,AfriPure,SUP047,205.66,237.29,0.16,True
+SKU00577,Nova Phones Item 577,Electronics,Phones,Nova,SUP008,5079.86,5833.46,0.16,True
+SKU00578,MetroChoice Phones Item 578,Electronics,Phones,Harvest,SUP054,2730.16,3180.82,0.16,True
+SKU00579,SafariLine Fresh Produce Item 579,Grocery,Fresh Produce,BluePeak,SUP030,164.32,229.96,0.16,True
+SKU00580,SafariLine Accessories Item 580,Electronics,Accessories,BluePeak,SUP032,3447.35,3786.11,0.16,True
+SKU00581,Amani Snacks Item 581,Grocery,Snacks,Rafiki,SUP052,87.49,140.42,0.16,True
+SKU00582,AfriPure Beverages Item 582,Grocery,Beverages,Harvest,SUP006,241.06,299.91,0.16,True
+SKU00583,Rafiki Hair Care Item 583,Personal Care,Hair Care,MetroChoice,SUP046,188.82,216.25,0.16,True
+SKU00584,Nova Fresh Produce Item 584,Grocery,Fresh Produce,SunVale,SUP013,65.21,86.86,0.16,True
+SKU00585,Rafiki Kidswear Item 585,Fashion,Kidswear,Kifaru,SUP007,652.27,910.11,0.16,True
+SKU00586,BluePeak Dairy Item 586,Grocery,Dairy,SafariLine,SUP036,258.39,328.21,0.16,True
+SKU00587,Rafiki Phones Item 587,Electronics,Phones,SunVale,SUP057,10996.77,11665.72,0.16,True
+SKU00588,Rafiki Oral Care Item 588,Personal Care,Oral Care,SafariLine,SUP025,134.53,149.06,0.16,True
+SKU00589,AfriPure Snacks Item 589,Grocery,Snacks,Amani,SUP050,40.99,60.93,0.16,True
+SKU00590,Amani Staples Item 590,Grocery,Staples,Nova,SUP017,94.03,109.38,0.16,True
+SKU00591,Nova Dairy Item 591,Grocery,Dairy,MetroChoice,SUP050,103.96,119.38,0.16,True
+SKU00592,Harvest Small Appliances Item 592,Home & Living,Small Appliances,SafariLine,SUP001,654.09,757.29,0.16,True
+SKU00593,BluePeak Baby Care Item 593,Personal Care,Baby Care,MetroChoice,SUP031,104.36,134.1,0.16,True
+SKU00594,Amani Dairy Item 594,Grocery,Dairy,SunVale,SUP032,283.38,449.23,0.16,True
+SKU00595,Nova Fresh Produce Item 595,Grocery,Fresh Produce,Nova,SUP001,122.17,142.3,0.16,True
+SKU00596,BluePeak Baby Care Item 596,Personal Care,Baby Care,MetroChoice,SUP044,79.21,117.35,0.16,True
+SKU00597,AfriPure Footwear Item 597,Fashion,Footwear,AfriPure,SUP002,296.39,358.2,0.16,True
+SKU00598,Harvest Beverages Item 598,Grocery,Beverages,Kifaru,SUP032,249.59,299.28,0.16,True
+SKU00599,SunVale Kitchenware Item 599,Home & Living,Kitchenware,MetroChoice,SUP019,753.86,938.28,0.16,True
+SKU00600,Nova Kidswear Item 600,Fashion,Kidswear,Kifaru,SUP022,767.3,1194.21,0.16,True
+SKU00601,Amani Staples Item 601,Grocery,Staples,Rafiki,SUP018,156.62,203.5,0.16,True
+SKU00602,Harvest Skin Care Item 602,Personal Care,Skin Care,Harvest,SUP022,330.99,406.98,0.16,True
+SKU00603,SafariLine Kitchenware Item 603,Home & Living,Kitchenware,Kifaru,SUP022,872.33,1077.69,0.16,True
+SKU00604,BluePeak Dairy Item 604,Grocery,Dairy,Amani,SUP020,147.29,209.73,0.16,True
+SKU00605,Rafiki Bedding Item 605,Home & Living,Bedding,AfriPure,SUP011,2676.38,2964.91,0.16,True
+SKU00606,Nova Staples Item 606,Grocery,Staples,SunVale,SUP059,122.92,170.09,0.16,True
+SKU00607,SafariLine Baby Care Item 607,Personal Care,Baby Care,BluePeak,SUP007,157.94,231.1,0.16,True
+SKU00608,Nova Fresh Produce Item 608,Grocery,Fresh Produce,AfriPure,SUP052,150.84,174.95,0.16,True
+SKU00609,Amani Staples Item 609,Grocery,Staples,Rafiki,SUP046,85.34,106.03,0.16,True
+SKU00610,BluePeak Cleaning Item 610,Home & Living,Cleaning,MetroChoice,SUP046,851.98,1069.86,0.16,True
+SKU00611,Amani Small Appliances Item 611,Home & Living,Small Appliances,BluePeak,SUP044,1498.05,1719.2,0.16,True
+SKU00612,SafariLine Kidswear Item 612,Fashion,Kidswear,Amani,SUP014,321.39,441.74,0.16,True
+SKU00613,MetroChoice Beverages Item 613,Grocery,Beverages,Harvest,SUP046,161.94,198.76,0.16,True
+SKU00614,AfriPure Kidswear Item 614,Fashion,Kidswear,BluePeak,SUP002,510.0,587.06,0.16,True
+SKU00615,BluePeak Staples Item 615,Grocery,Staples,SafariLine,SUP041,208.57,262.35,0.16,True
+SKU00616,Amani Beverages Item 616,Grocery,Beverages,SafariLine,SUP032,237.23,279.5,0.16,True
+SKU00617,AfriPure Staples Item 617,Grocery,Staples,AfriPure,SUP017,159.11,187.25,0.16,True
+SKU00618,Nova Computing Item 618,Electronics,Computing,MetroChoice,SUP012,8952.01,9943.58,0.16,True
+SKU00619,SunVale Snacks Item 619,Grocery,Snacks,SunVale,SUP026,74.44,111.18,0.16,True
+SKU00620,Harvest Baby Care Item 620,Personal Care,Baby Care,AfriPure,SUP024,183.35,216.21,0.16,True
+SKU00621,SafariLine Skin Care Item 621,Personal Care,Skin Care,AfriPure,SUP007,221.06,315.09,0.16,True
+SKU00622,Nova Footwear Item 622,Fashion,Footwear,Nova,SUP022,115.03,134.3,0.16,True
+SKU00623,BluePeak Staples Item 623,Grocery,Staples,MetroChoice,SUP014,317.26,441.3,0.16,True
+SKU00624,Harvest Audio Item 624,Electronics,Audio,Harvest,SUP033,2929.68,3522.79,0.16,True
+SKU00625,Nova Womenswear Item 625,Fashion,Womenswear,SafariLine,SUP016,889.44,1067.44,0.16,True
+SKU00626,MetroChoice Baby Care Item 626,Personal Care,Baby Care,AfriPure,SUP032,254.26,316.0,0.16,True
+SKU00627,AfriPure Accessories Item 627,Electronics,Accessories,Nova,SUP054,3820.49,4554.82,0.16,True
+SKU00628,BluePeak Hair Care Item 628,Personal Care,Hair Care,SunVale,SUP021,93.01,131.74,0.16,True
+SKU00629,Kifaru Dairy Item 629,Grocery,Dairy,BluePeak,SUP054,94.58,126.97,0.16,True
+SKU00630,Amani Fresh Produce Item 630,Grocery,Fresh Produce,Kifaru,SUP009,230.46,254.48,0.16,True
+SKU00631,AfriPure Phones Item 631,Electronics,Phones,Nova,SUP032,4943.61,5978.98,0.16,True
+SKU00632,SunVale Small Appliances Item 632,Home & Living,Small Appliances,MetroChoice,SUP039,1710.9,2511.88,0.16,True
+SKU00633,Kifaru Footwear Item 633,Fashion,Footwear,SunVale,SUP058,580.19,783.82,0.16,True
+SKU00634,Rafiki Computing Item 634,Electronics,Computing,Nova,SUP001,2416.63,2571.34,0.16,True
+SKU00635,Nova Oral Care Item 635,Personal Care,Oral Care,MetroChoice,SUP029,114.45,125.02,0.16,True
+SKU00636,Nova Dairy Item 636,Grocery,Dairy,BluePeak,SUP023,35.66,42.21,0.16,True
+SKU00637,Rafiki Snacks Item 637,Grocery,Snacks,Rafiki,SUP001,234.67,350.27,0.16,True
+SKU00638,Harvest Menswear Item 638,Fashion,Menswear,MetroChoice,SUP029,252.73,278.03,0.16,True
+SKU00639,SunVale Baby Care Item 639,Personal Care,Baby Care,BluePeak,SUP029,151.37,203.53,0.16,True
+SKU00640,SafariLine Snacks Item 640,Grocery,Snacks,BluePeak,SUP016,27.63,34.43,0.16,True
+SKU00641,Rafiki Beverages Item 641,Grocery,Beverages,Kifaru,SUP003,63.04,99.86,0.16,True
+SKU00642,BluePeak Fresh Produce Item 642,Grocery,Fresh Produce,Amani,SUP042,81.16,90.97,0.16,True
+SKU00643,SunVale Staples Item 643,Grocery,Staples,SafariLine,SUP017,99.01,116.87,0.16,True
+SKU00644,BluePeak Womenswear Item 644,Fashion,Womenswear,SafariLine,SUP015,915.84,1216.47,0.16,True
+SKU00645,SafariLine Oral Care Item 645,Personal Care,Oral Care,Kifaru,SUP003,556.69,783.86,0.16,True
+SKU00646,BluePeak Staples Item 646,Grocery,Staples,Rafiki,SUP043,111.32,132.83,0.16,True
+SKU00647,Kifaru Kitchenware Item 647,Home & Living,Kitchenware,AfriPure,SUP039,465.22,601.39,0.16,True
+SKU00648,Kifaru Baby Care Item 648,Personal Care,Baby Care,Kifaru,SUP003,376.16,445.49,0.16,True
+SKU00649,Amani Staples Item 649,Grocery,Staples,MetroChoice,SUP022,118.69,133.72,0.16,True
+SKU00650,SafariLine Beverages Item 650,Grocery,Beverages,AfriPure,SUP050,44.31,50.65,0.16,True
+SKU00651,SunVale Dairy Item 651,Grocery,Dairy,Harvest,SUP049,836.19,1181.92,0.16,True
+SKU00652,Kifaru Hair Care Item 652,Personal Care,Hair Care,SunVale,SUP002,206.31,303.57,0.16,True
+SKU00653,Nova Hair Care Item 653,Personal Care,Hair Care,Nova,SUP005,271.73,319.89,0.16,True
+SKU00654,Amani Kitchenware Item 654,Home & Living,Kitchenware,Nova,SUP044,649.83,994.31,0.16,True
+SKU00655,Kifaru Small Appliances Item 655,Home & Living,Small Appliances,Nova,SUP010,197.37,222.9,0.16,True
+SKU00656,AfriPure Bedding Item 656,Home & Living,Bedding,Amani,SUP047,512.32,749.13,0.16,True
+SKU00657,Harvest Fresh Produce Item 657,Grocery,Fresh Produce,Harvest,SUP055,101.1,123.48,0.16,True
+SKU00658,Harvest Menswear Item 658,Fashion,Menswear,Amani,SUP021,449.77,605.75,0.16,True
+SKU00659,SafariLine Fresh Produce Item 659,Grocery,Fresh Produce,Nova,SUP006,123.2,158.0,0.16,True
+SKU00660,SafariLine Phones Item 660,Electronics,Phones,Harvest,SUP024,2301.12,2539.2,0.16,True
+SKU00661,SunVale Skin Care Item 661,Personal Care,Skin Care,AfriPure,SUP057,199.44,241.03,0.16,True
+SKU00662,Kifaru Dairy Item 662,Grocery,Dairy,Harvest,SUP041,49.64,59.76,0.16,True
+SKU00663,Nova Cleaning Item 663,Home & Living,Cleaning,Nova,SUP039,542.5,787.35,0.16,True
+SKU00664,Rafiki Menswear Item 664,Fashion,Menswear,AfriPure,SUP012,273.93,338.17,0.16,True
+SKU00665,AfriPure Fresh Produce Item 665,Grocery,Fresh Produce,Harvest,SUP038,52.68,66.81,0.16,True
+SKU00666,SunVale Kidswear Item 666,Fashion,Kidswear,MetroChoice,SUP014,595.36,937.7,0.16,True
+SKU00667,Harvest Snacks Item 667,Grocery,Snacks,SunVale,SUP033,120.92,136.39,0.16,True
+SKU00668,SafariLine Menswear Item 668,Fashion,Menswear,Harvest,SUP030,247.61,334.74,0.16,True
+SKU00669,Harvest Skin Care Item 669,Personal Care,Skin Care,SafariLine,SUP010,671.37,854.21,0.16,True
+SKU00670,MetroChoice Womenswear Item 670,Fashion,Womenswear,Nova,SUP055,534.42,776.61,0.16,True
+SKU00671,Kifaru Baby Care Item 671,Personal Care,Baby Care,Amani,SUP007,335.43,494.93,0.16,True
+SKU00672,Rafiki Snacks Item 672,Grocery,Snacks,Nova,SUP034,90.35,100.01,0.16,True
+SKU00673,Rafiki Kitchenware Item 673,Home & Living,Kitchenware,MetroChoice,SUP019,317.04,384.98,0.16,True
+SKU00674,BluePeak Beverages Item 674,Grocery,Beverages,AfriPure,SUP005,86.02,126.66,0.16,True
+SKU00675,Rafiki Fresh Produce Item 675,Grocery,Fresh Produce,Amani,SUP040,269.54,358.57,0.16,True
+SKU00676,AfriPure Skin Care Item 676,Personal Care,Skin Care,Amani,SUP012,423.12,477.31,0.16,True
+SKU00677,Nova Kidswear Item 677,Fashion,Kidswear,AfriPure,SUP055,1143.59,1286.95,0.16,True
+SKU00678,Amani Kitchenware Item 678,Home & Living,Kitchenware,MetroChoice,SUP026,1180.01,1385.97,0.16,True
+SKU00679,SafariLine Womenswear Item 679,Fashion,Womenswear,Rafiki,SUP034,233.8,290.6,0.16,True
+SKU00680,SafariLine Bedding Item 680,Home & Living,Bedding,BluePeak,SUP060,1118.44,1306.03,0.16,True
+SKU00681,AfriPure Menswear Item 681,Fashion,Menswear,Rafiki,SUP056,1015.75,1539.1,0.16,True
+SKU00682,Amani Snacks Item 682,Grocery,Snacks,AfriPure,SUP027,232.06,282.87,0.16,True
+SKU00683,Rafiki Accessories Item 683,Electronics,Accessories,MetroChoice,SUP038,5252.65,6397.72,0.16,True
+SKU00684,AfriPure Fresh Produce Item 684,Grocery,Fresh Produce,Kifaru,SUP045,58.93,67.73,0.16,True
+SKU00685,Harvest Staples Item 685,Grocery,Staples,SunVale,SUP055,98.14,144.28,0.16,True
+SKU00686,AfriPure Oral Care Item 686,Personal Care,Oral Care,Rafiki,SUP002,199.13,289.08,0.16,True
+SKU00687,SafariLine Audio Item 687,Electronics,Audio,Amani,SUP050,4831.36,5220.82,0.16,True
+SKU00688,AfriPure Accessories Item 688,Electronics,Accessories,Nova,SUP059,6219.15,7365.89,0.16,True
+SKU00689,Harvest Accessories Item 689,Electronics,Accessories,Kifaru,SUP025,2803.55,3305.27,0.16,True
+SKU00690,MetroChoice Accessories Item 690,Electronics,Accessories,BluePeak,SUP012,4492.28,5222.67,0.16,True
+SKU00691,SafariLine Phones Item 691,Electronics,Phones,MetroChoice,SUP054,4014.86,4645.54,0.16,True
+SKU00692,Rafiki Hair Care Item 692,Personal Care,Hair Care,Nova,SUP050,114.54,131.43,0.16,True
+SKU00693,MetroChoice Bedding Item 693,Home & Living,Bedding,Kifaru,SUP037,599.01,927.9,0.16,True
+SKU00694,Rafiki Snacks Item 694,Grocery,Snacks,Nova,SUP025,108.04,150.61,0.16,True
+SKU00695,Amani Computing Item 695,Electronics,Computing,SunVale,SUP015,6353.12,7301.3,0.16,True
+SKU00696,AfriPure Accessories Item 696,Electronics,Accessories,Nova,SUP004,5489.03,5921.75,0.16,True
+SKU00697,BluePeak Snacks Item 697,Grocery,Snacks,AfriPure,SUP001,45.49,64.35,0.16,True
+SKU00698,AfriPure Computing Item 698,Electronics,Computing,AfriPure,SUP056,5872.58,6685.16,0.16,True
+SKU00699,Harvest Womenswear Item 699,Fashion,Womenswear,SunVale,SUP016,903.23,1438.81,0.16,True
+SKU00700,MetroChoice Staples Item 700,Grocery,Staples,AfriPure,SUP058,65.32,76.5,0.16,True
+SKU00701,Kifaru Accessories Item 701,Electronics,Accessories,SunVale,SUP001,5756.19,6316.4,0.16,True
+SKU00702,Rafiki Kitchenware Item 702,Home & Living,Kitchenware,Nova,SUP007,401.13,631.17,0.16,True
+SKU00703,SafariLine Hair Care Item 703,Personal Care,Hair Care,AfriPure,SUP038,266.89,415.28,0.16,True
+SKU00704,Amani Skin Care Item 704,Personal Care,Skin Care,Harvest,SUP039,130.24,142.21,0.16,True
+SKU00705,BluePeak Kitchenware Item 705,Home & Living,Kitchenware,Nova,SUP028,734.68,1037.5,0.16,True
+SKU00706,AfriPure Small Appliances Item 706,Home & Living,Small Appliances,MetroChoice,SUP059,569.04,708.06,0.16,True
+SKU00707,SunVale Womenswear Item 707,Fashion,Womenswear,Harvest,SUP004,1124.37,1412.24,0.16,False
+SKU00708,Kifaru Small Appliances Item 708,Home & Living,Small Appliances,MetroChoice,SUP016,370.33,552.84,0.16,True
+SKU00709,SunVale Kidswear Item 709,Fashion,Kidswear,Amani,SUP044,459.65,516.33,0.16,True
+SKU00710,SafariLine Kidswear Item 710,Fashion,Kidswear,Amani,SUP050,341.56,393.11,0.16,True
+SKU00711,SunVale Womenswear Item 711,Fashion,Womenswear,SafariLine,SUP049,554.42,713.78,0.16,True
+SKU00712,AfriPure Snacks Item 712,Grocery,Snacks,Nova,SUP030,151.53,200.87,0.16,True
+SKU00713,Rafiki Snacks Item 713,Grocery,Snacks,Rafiki,SUP004,182.33,245.58,0.16,True
+SKU00714,SafariLine Beverages Item 714,Grocery,Beverages,Nova,SUP030,145.46,184.72,0.16,True
+SKU00715,SafariLine Audio Item 715,Electronics,Audio,BluePeak,SUP027,3103.95,3386.87,0.16,True
+SKU00716,BluePeak Beverages Item 716,Grocery,Beverages,BluePeak,SUP047,90.41,132.27,0.16,True
+SKU00717,SunVale Footwear Item 717,Fashion,Footwear,MetroChoice,SUP057,312.44,395.89,0.16,True
+SKU00718,AfriPure Staples Item 718,Grocery,Staples,Rafiki,SUP018,67.23,80.64,0.16,True
+SKU00719,Kifaru Fresh Produce Item 719,Grocery,Fresh Produce,Amani,SUP010,29.94,33.18,0.16,True
+SKU00720,Rafiki Dairy Item 720,Grocery,Dairy,SafariLine,SUP021,123.52,150.69,0.16,True

@@ -1,0 +1,25 @@
+store_id,store_name,city,region,store_type,opened_date,floor_space_sqm,demand_index
+STR001,Nairobi Market Hub 1,Nairobi,Urban,Mall,2021-06-15,705,1.353
+STR002,Mombasa Market Hub 1,Mombasa,Coastal,Express,2019-01-03,885,1.118
+STR003,Kisumu Market Hub 1,Kisumu,Lake,Flagship,2018-05-08,905,0.822
+STR004,Nakuru Market Hub 1,Nakuru,Rift,High Street,2019-12-20,949,0.756
+STR005,Eldoret Market Hub 1,Eldoret,Rift,Express,2022-02-16,659,0.87
+STR006,Thika Market Hub 1,Thika,Metro,High Street,2020-11-04,766,0.727
+STR007,Machakos Market Hub 1,Machakos,Eastern,High Street,2023-04-22,684,0.656
+STR008,Meru Market Hub 1,Meru,Mt Kenya,Mall,2021-10-31,720,0.592
+STR009,Nyeri Market Hub 1,Nyeri,Mt Kenya,Mall,2022-08-30,213,0.552
+STR010,Kakamega Market Hub 1,Kakamega,Western,High Street,2017-08-22,558,0.484
+STR011,Kisii Market Hub 1,Kisii,Western,Express,2017-01-21,617,0.462
+STR012,Kitale Market Hub 1,Kitale,Rift,Mall,2022-03-27,683,0.519
+STR013,Nairobi Market Hub 2,Nairobi,Urban,High Street,2023-08-09,705,1.25
+STR014,Mombasa Market Hub 2,Mombasa,Coastal,Express,2018-08-25,751,1.154
+STR015,Kisumu Market Hub 2,Kisumu,Lake,High Street,2021-10-09,409,0.916
+STR016,Nakuru Market Hub 2,Nakuru,Rift,Mall,2018-03-11,715,0.803
+STR017,Eldoret Market Hub 2,Eldoret,Rift,Mall,2021-01-11,351,0.861
+STR018,Thika Market Hub 2,Thika,Metro,Express,2021-08-05,605,0.811
+STR019,Machakos Market Hub 2,Machakos,Eastern,Express,2021-10-12,540,0.621
+STR020,Meru Market Hub 2,Meru,Mt Kenya,High Street,2023-05-17,552,0.551
+STR021,Nyeri Market Hub 2,Nyeri,Mt Kenya,High Street,2020-08-28,439,0.578
+STR022,Kakamega Market Hub 2,Kakamega,Western,Mall,2023-10-05,736,0.577
+STR023,Kisii Market Hub 2,Kisii,Western,High Street,2023-01-15,573,0.525
+STR024,Kitale Market Hub 2,Kitale,Rift,Wholesale,2019-12-24,636,0.501
